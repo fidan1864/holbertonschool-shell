@@ -1,2 +1,3 @@
 #!/bin/bash
 chown betty hello
+echo >> 3-new_owner
