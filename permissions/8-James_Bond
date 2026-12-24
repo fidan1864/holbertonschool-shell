@@ -1,2 +1,3 @@
 #!/bin/bash
-chmod -------rwx hello
+chmod o=rwx hello
+chmod u=,g= hello
